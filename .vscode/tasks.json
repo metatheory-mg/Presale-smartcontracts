@@ -1,0 +1,27 @@
+{
+  "version": "1.0.0",
+
+  "projectInfo": {
+    "name": "presalesmartcontracts",
+    "description": "multi-environment blockchain deployment.",
+    "uuid": "e9b53a7c-2342-4b15-b02d-bd8b8f6a03f9",
+    "authors": [
+      {
+        "name": "Juliette Clarke",
+        "role": "Lead Engineer"
+      }
+    ],
+    "createdAt": "",
+    "lastUpdated": "${currentDate}",
+    "license": "MIT",
+    "tags": [
+      "dApp",
+      "web3",
+      "token-presale",
+      "automation",
+      "ci/cd",
+      "smart-contracts",
+      "frontend-backend-integration"
+    ]
+  }
+}
